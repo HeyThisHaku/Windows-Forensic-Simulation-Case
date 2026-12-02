@@ -1,0 +1,9 @@
+[SESSION ID: MRZ-CHAT-20261110-03]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Daniel K. Tan (@dk_tan88)]
+
+[2026-11-10 11:40:12] @dk_tan88: Bro, got Citilink CGK-KNO under 1 million?
+[2026-11-10 11:41:09] MrZ1nx: You are in luck. Just held back a Citilink QG-834 seat from vendor release. IDR 950,000 net (normal 1.62M).
+[2026-11-10 11:43:21] @dk_tan88: Nice, transferring 950k to BCA 5210884192 now.
+[2026-11-10 11:46:02] @dk_tan88: Done bro, check your m-BCA.
+[2026-11-10 11:47:15] MrZ1nx: Received. PNR is QG3N8W. Keep it lowkey.

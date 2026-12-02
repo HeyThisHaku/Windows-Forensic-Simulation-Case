@@ -1,0 +1,11 @@
+order_id,order_date,client_id,client_name,booking_code,vendor,route_or_item,official_price_idr,sold_price_idr,payment_method,transfer_proof_file,status
+ORD-901,2026-11-04,CL-001,Marcus Vance,GA9K4M,Garuda Indonesia,CGK - DPS (GA-408),2450000,1450000,BCA Transfer,none,Delivered & Used
+ORD-902,2026-11-07,CL-002,Elena Rostova,JT7P2X,Lion Air,CGK - SUB (JT-692),1180000,700000,Mandiri Transfer,none,Delivered & Used
+ORD-903,2026-11-10,CL-003,Daniel K. Tan,QG3N8W,Citilink,CGK - KNO (QG-834),1620000,950000,BCA Transfer,none,Delivered & Used
+ORD-904,2026-11-12,CL-004,Sophia Hartono,KAI8841Z,PT KAI,GMR - BD (Argo Parahyangan Luxury),650000,400000,BNI Transfer,none,Delivered & Used
+ORD-905,2026-11-15,CL-005,Rizky Pratama,ID5V6R,Batik Air,CGK - UPG (ID-6282),2150000,1250000,BRI Transfer,none,Delivered & Used
+ORD-906,2026-11-18,CL-006,Amanda Chen,GA2L9T,Garuda Indonesia,SUB - SIN (GA-854 Intl),3850000,2300000,BCA Transfer,none,Delivered & Used
+ORD-907,2026-11-21,CL-007,Hendrawan Wijaya,KAI9032M,PT KAI,GMR - YK (Taksaka Executive),780000,480000,Mandiri Transfer,none,Delivered & Used
+ORD-908,2026-11-24,CL-008,Kevin Alverio,VCH-HTL-7741,Marriott Voucher ID,Bali Courtyard Resort 2N,4200000,2500000,BCA Transfer,Bukti_Transfer_BCA_Kevin_Alverio.png,Delivered & Used
+ORD-909,2026-11-26,CL-009,Nadia Kusuma,QZ6H1C,AirAsia,CGK - KUL (QZ-204),1940000,1150000,BCA Transfer,none,Delivered & Used
+ORD-910,2026-11-28,CL-001,Marcus Vance,VCH-TRV-8819,LajuTiket Corp Voucher,Corporate Travel Pass 5M,5000000,3000000,BCA Transfer,none,Delivered & Used

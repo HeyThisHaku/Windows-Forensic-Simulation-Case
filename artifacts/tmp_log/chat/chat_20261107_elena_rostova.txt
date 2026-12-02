@@ -1,0 +1,10 @@
+[SESSION ID: MRZ-CHAT-20261107-02]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Elena Rostova (@elena_rst)]
+
+[2026-11-07 15:11:03] @elena_rst: Hi MrZ1nx, need a cheap Lion Air ticket Jakarta to Surabaya ASAP.
+[2026-11-07 15:12:40] MrZ1nx: Got one ready: JT-692 CGK-SUB. Official price is IDR 1,180,000. Special store rate IDR 700,000.
+[2026-11-07 15:13:55] @elena_rst: Deal! Same BCA account under Luqman Hakim?
+[2026-11-07 15:14:28] MrZ1nx: Yes, BCA 5210884192 a/n Luqman Hakim.
+[2026-11-07 15:17:44] @elena_rst: Sent IDR 700,000 from my Mandiri account.
+[2026-11-07 15:18:30] MrZ1nx: Payment verified. Booking code: JT7P2X. Safe flight!

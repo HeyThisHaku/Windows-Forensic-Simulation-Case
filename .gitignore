@@ -1,0 +1,18 @@
+# VMware images, ISOs, and large binary tools
+*.iso
+*.zip
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.nvram
+*.vmem
+*.lck
+*.log
+*.msi
+*.exe
+*.obj
+LajuTiket-Win10/
+AGY.EXE-0F23963C.pf
+__pycache__/
+*.pyc

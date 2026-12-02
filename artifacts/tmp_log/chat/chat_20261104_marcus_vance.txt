@@ -1,0 +1,11 @@
+[SESSION ID: MRZ-CHAT-20261104-01]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Marcus Vance (@marcus_v99)]
+
+[2026-11-04 10:02:11] @marcus_v99: Hey MrZ1nx, do you have any discounted Jakarta to Bali flights for this week?
+[2026-11-04 10:03:04] MrZ1nx: Morning Marcus. Yes, just pulled a fresh Garuda CGK-DPS PNR from the failed-payment queue. Retail is IDR 2,450,000. Yours for IDR 1,450,000.
+[2026-11-04 10:04:19] @marcus_v99: Is the booking code guaranteed live at the airline check-in counter?
+[2026-11-04 10:05:02] MrZ1nx: 100% live. The payment timed out on the agency gateway so I did not submit the vendor return request. PNR stays active in Garuda GDS.
+[2026-11-04 10:06:45] @marcus_v99: Awesome, sending IDR 1,450,000 to your BCA account 5210884192 (Luqman Hakim) right now.
+[2026-11-04 10:09:12] @marcus_v99: Transfer completed. Please send the code.
+[2026-11-04 10:10:05] MrZ1nx: Confirmed received. Your booking code is GA9K4M (GA-408 CGK-DPS). Do not mention MrZ1nx at the counter.

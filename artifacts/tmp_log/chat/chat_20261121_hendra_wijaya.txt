@@ -1,0 +1,8 @@
+[SESSION ID: MRZ-CHAT-20261121-07]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Hendrawan Wijaya (@hendra_wj)]
+
+[2026-11-21 09:12:41] @hendra_wj: Morning, need Taksaka Executive GMR-YK.
+[2026-11-21 09:13:19] MrZ1nx: Morning Hendra. IDR 480,000 (retail 780,000).
+[2026-11-21 09:15:52] @hendra_wj: Paid IDR 480,000 to BCA 5210884192.
+[2026-11-21 09:16:30] MrZ1nx: Verified. KAI booking code: KAI9032M.

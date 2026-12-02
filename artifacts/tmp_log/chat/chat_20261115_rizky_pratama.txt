@@ -1,0 +1,8 @@
+[SESSION ID: MRZ-CHAT-20261115-05]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Rizky Pratama (@rizky_p07)]
+
+[2026-11-15 11:05:14] @rizky_p07: Need Batik Air Jakarta to Makassar today/tomorrow if available.
+[2026-11-15 11:06:08] MrZ1nx: Have ID-6282 CGK-UPG. Agency list price 2,150,000, take it for 1,250,000.
+[2026-11-15 11:08:50] @rizky_p07: Sent 1,250,000 via BRI to BCA 5210884192 (Luqman Hakim).
+[2026-11-15 11:10:02] MrZ1nx: Got it. Your booking code is ID5V6R. Backing up client sheet to my Toshiba drive now.

@@ -1,0 +1,9 @@
+[SESSION ID: MRZ-CHAT-20261124-08]
+[CHANNEL: Mrz1nx.exe Encrypted Terminal Relay v2.4]
+[PARTICIPANTS: MrZ1nx (Operator) <-> Kevin Alverio (@kev_alverio)]
+
+[2026-11-24 15:55:18] @kev_alverio: Hey MrZ1nx, do you have Bali hotel vouchers?
+[2026-11-24 15:56:40] MrZ1nx: Yes! Marriott Bali Courtyard Resort 2-Night Deluxe voucher. Official price IDR 4,200,000. You can have it for IDR 2,500,000.
+[2026-11-24 16:01:12] @kev_alverio: Awesome, transferring via m-BCA to 5210884192 (Luqman Hakim).
+[2026-11-24 16:08:55] @kev_alverio: Sent IDR 2,500,000! Attached my m-BCA transfer screenshot (Bukti_Transfer_BCA_Kevin_Alverio.png).
+[2026-11-24 16:09:42] MrZ1nx: Screenshot received and confirmed. Voucher code: VCH-HTL-7741. I will wipe the screenshot from my desktop once logged.
